@@ -1,0 +1,13 @@
+# Java / Spring Boot
+target/
+build/
+.idea/
+*.class
+
+# Node / React
+node_modules/
+dist/
+.vscode/
+
+# OS files
+.DS_Store
